@@ -813,6 +813,7 @@ lines:
         - stops: 67 # Corio
         - stops: 156 # Lara
         - stops: 160 # Little River
+        - stops: 296 # Werribee
         - stops: 310 # Wyndham Vale
         - stops: 323 # West Tarneit
         - stops: 269 # Tarneit
